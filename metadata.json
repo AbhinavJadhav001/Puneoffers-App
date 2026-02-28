@@ -1,0 +1,5 @@
+{
+  "name": "PuneOffers - Hyperlocal Live Deals",
+  "description": "A real-time hyperlocal platform for Pune residents to discover live offers from local shops, cafes, and businesses.",
+  "requestFramePermissions": ["geolocation"]
+}
